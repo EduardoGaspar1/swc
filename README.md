@@ -107,3 +107,5 @@ Una tarea se considera terminada cuando:
 - OSPF funcional en la red. Autoredirección de los datos en caso de caídas.
 
 **Sprint 1 (07/10/2026 – 21/10/2026):** arranque del proyecto, backlog inicial y capítulo 1 de la memoria.
+**Sprint 2 (16/11/2026 – 30/11/2026):** configuración de sedes, empresas y principio de la red.
+**Sprint 3 (30/11/2026 – 16/12/2026):** documentación, WAN virtual y primer monitor de conectividad fixes de errores.
